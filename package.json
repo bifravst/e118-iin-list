@@ -35,8 +35,8 @@
   "devDependencies": {
     "@bifravst/eslint-config-typescript": "8.0.17",
     "@bifravst/prettier-config": "2.0.7",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
     "check-node-version": "4.2.1",
